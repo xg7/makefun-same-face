@@ -24,6 +24,8 @@ ENTRY = (
 
 # The gate: /output/entry.txt must be UTF-8 text of 1 to 1000 characters.
 # Keep it short enough to read at a glance: formula, template, example, check.
+# Mira is the example; any [FACE LOCK] fills the same slots.
+# The template stays identical; only [SCENE] and [LIGHT] change.
 assert 1 <= len(ENTRY) <= 1000, "entry must be 1-1000 characters"
 assert ENTRY == ENTRY.strip(), "entry must not start or end with whitespace"
 
